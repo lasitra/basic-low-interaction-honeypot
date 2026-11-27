@@ -1,0 +1,26 @@
+{
+  "host": "0.0.0.0",
+  "log_dir": "logs",
+  "services": {
+    "ssh": {
+      "enabled": true,
+      "port": 2222,
+      "banner": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6"
+    },
+    "telnet": {
+      "enabled": true,
+      "port": 2323,
+      "banner": "\r\nUbuntu 22.04 LTS\r\nlogin: "
+    },
+    "http": {
+      "enabled": true,
+      "port": 8080,
+      "server_header": "Apache/2.4.52 (Ubuntu)"
+    },
+    "ftp": {
+      "enabled": true,
+      "port": 2121,
+      "banner": "220 ProFTPD 1.3.5 Server (Ubuntu) [::ffff:127.0.0.1]"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  honeypot:
+    build: .
+    container_name: low_interaction_honeypot
+    restart: unless-stopped
+    ports:
+      # Format: "HOST_PORT:CONTAINER_PORT"
+      # Change host ports to 22, 23, 80, 21 if deploying on a dedicated VPS
+      - "2222:2222"
+      - "2323:2323"
+      - "8080:8080"
+      - "2121:2121"
+    volumes:
+      - ./logs:/app/logs
+      - ./config.json:/app/config.json:ro
